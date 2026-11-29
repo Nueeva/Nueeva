@@ -8,8 +8,7 @@
 [xssscope](https://github.com/Nueeva/xssscope) &nbsp;·&nbsp;
 [ctf-toolkit](https://github.com/Nueeva/CTF-Toolkit) &nbsp;·&nbsp;
 [clouvia](https://linktr.ee/die_de_nueva) &nbsp;·&nbsp;
-[linkedin](https://linkedin.com/in/Nueva) &nbsp;·&nbsp;
-[email](mailto:rifqiariansyah123@gmail.com)
+[linkedin](https://linkedin.com/in/Nueva)
 
 </div>
 
@@ -26,7 +25,7 @@ Self-taught security researcher and software engineer with a deep passion for We
 - 🔬 **Active Research:** Developing zero-dependency offensive tooling (**[xssscope](https://github.com/Nueeva/xssscope)**) and modular CTF frameworks (**[CTF-Toolkit](https://github.com/Nueeva/CTF-Toolkit)**).
 - 💼 **Ecosystem:** Founder & Lead at **[Clouvia](https://linktr.ee/die_de_nueva)** (Cloud hosting & secure web infrastructure).
 - 🤝 **Engagement Status:** Open for **Web Security Audits, Pentesting Collaborations, and Vulnerability Research**.
-- 📬 **Direct Inquiries:** [rifqiariansyah123@gmail.com](mailto:rifqiariansyah123@gmail.com)
+- 📬 **Direct Inquiries:** [Telegram — @nueva_inc](https://t.me/nueva_inc)
 
 <br/>
 
@@ -95,7 +94,5 @@ Self-taught security researcher and software engineer with a deep passion for We
   <a href="https://twitter.com/nueeva"><img src="https://img.shields.io/badge/Twitter-nueeva-0d1117?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
   <a href="https://linkedin.com/in/Nueva"><img src="https://img.shields.io/badge/LinkedIn-Nueva-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://discord.com/users/Clouvia"><img src="https://img.shields.io/badge/Discord-Clouvia-0d1117?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" /></a>
-  <a href="https://wa.me/+6281212994597"><img src="https://img.shields.io/badge/WhatsApp-+6281212994597-0d1117?style=flat-square&logo=whatsapp&logoColor=25D366" alt="WhatsApp" /></a>
   <a href="https://t.me/nueva_inc"><img src="https://img.shields.io/badge/Telegram-nueva_inc-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram" /></a>
-  <a href="mailto:rifqiariansyah123@gmail.com"><img src="https://img.shields.io/badge/Email-rifqiariansyah123@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
